@@ -12,6 +12,7 @@ const profile = {
   footer: "Made to keep you connected.",
 
   links: [
+    {label: "Pay via UPI", icon: "₹",url: "upi://pay?pa=9566853675%40ptyes&pn=Kanishka%20Computers%20and%20Mobiles&cu=INR"},
     {
       label: "Instagram",
       icon: "◎",
@@ -32,7 +33,7 @@ const profile = {
       icon: "f",
       url: "https://www.facebook.com/profile.php?id=61586259227213"
     },
-    //{label: "Pay via UPI", icon: "₹",url: "upi://pay?pa=9566853675%40ptyes&pn=Kanishka%20Computers%20and%20Mobiles&cu=INR"},
+    
     // { label: "YouTube", icon: "▶", url: "https://youtube.com/@yourchannel" },
     {
       label: "Google Review",
