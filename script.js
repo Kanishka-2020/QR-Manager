@@ -12,7 +12,7 @@ const profile = {
     { label: "Instagram", icon: "◎", url: "https://www.instagram.com/kanishkacomputers" },
     { label: "Threads", icon: "↗", url: "https://www.threads.net/@kanishkacomputers" },
     { label: "WhatsApp", icon: "◉", url: "https://wa.me/918870514931" },
-    { label: "Facebook", icon: "f", url: "https://facebook.com/yourusername" },
+    { label: "Facebook", icon: "f", url: "https://www.facebook.com/profile.php?id=61586259227213&utm_source=chatgpt.com" },
     //{ label: "YouTube", icon: "▶", url: "https://youtube.com/@yourchannel" },
     { label: "Google Maps", icon: "⌖", url: "https://maps.app.goo.gl/DeA4166DwMYsfp236" },
     //{ label: "Website", icon: "↗", url: "https://yourwebsite.com" }
