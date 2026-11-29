@@ -12,7 +12,7 @@ const profile = {
   footer: "Made to keep you connected.",
 
   links: [
-    {label: "Pay via UPI ID", icon: "₹",url: "upi://pay?pa=kanishkacmss-2%40okaxis&pn=Kanishka%20Computers&cu=INR"},
+    {label: "Pay via UPI", icon: "₹",url: "upi://pay?pa=kanishkacmss-2@okaxis&pn=Kanishka%20Computers&cu=INR"},
     {
       label: "Instagram",
       icon: "◎",
